@@ -1,0 +1,7 @@
+[2026-01-16 02:10:35] [START] 开始处理项目 https://github.com/bbangjooo/mcp-installer
+[2026-01-16 02:10:52] [INFO] 项目分析完成
+[2026-01-16 02:10:52] [INFO] 项目类型: Node.js
+[2026-01-16 02:10:52] [INFO] MCP服务端项目: 是
+[2026-01-16 02:10:52] [INFO] 传输协议: stdio
+[2026-01-16 02:11:43] [SUCCESS] 本地测试成功，发现3个工具
+[2026-01-16 02:11:43] [INFO] 工具列表: find_mcp, collect_config, install_mcp
